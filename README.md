@@ -24,5 +24,3 @@
 2. Open the desired game folder.
 3. Launch `index.html` in your browser.
 
-## 🌐 Live Demos
-- [Play Strategy Games Online](https://your-github-pages-link)
